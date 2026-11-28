@@ -1,9 +1,9 @@
 {
   "version": "2.4.0",
-  "lastUpdated": "2026-11-28T17:31:22.560176+05:00",
+  "lastUpdated": "2026-11-29T01:38:30.308103+05:00",
   "timezone": "Asia/Karachi (PKT)",
   "schedule": "09:00 PKT & 18:00 PKT Daily",
-  "totalTools": 31,
+  "totalTools": 33,
   "tools": [
     {
       "id": "summarizer",
@@ -550,6 +550,42 @@
       ],
       "modalId": "modal-preview",
       "discoveredAt": "2026-11-28 05:31 PM PKT"
+    },
+    {
+      "id": "log-anomaly-detector",
+      "name": "Log Anomaly Detector",
+      "category": "Developer",
+      "iconClass": "icon-dev",
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83\"/></svg>",
+      "desc": "Automatically parses raw server logs to identify patterns, security threats, and performance bottlenecks in real-time. It reduces debugging time by highlighting critical errors amidst high-volume data streams.",
+      "status": "coming-soon",
+      "statusLabel": "New Discovery",
+      "popular": false,
+      "features": [
+        "Pattern Recognition",
+        "Real-time Alerting",
+        "Security Threat Identification"
+      ],
+      "modalId": "modal-preview",
+      "discoveredAt": "2026-11-29 01:38 AM PKT"
+    },
+    {
+      "id": "content-repurposing-engine",
+      "name": "Content Repurposing Engine",
+      "category": "Writing",
+      "iconClass": "icon-writing",
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 2v20M2 12h20\"/></svg>",
+      "desc": "Transforms long-form articles or transcripts into optimized social media threads, newsletters, and blog summaries. It maximizes content reach by maintaining brand voice across multiple distribution channels.",
+      "status": "coming-soon",
+      "statusLabel": "New Discovery",
+      "popular": false,
+      "features": [
+        "Multi-format Export",
+        "Tone Consistency Analysis",
+        "Platform-specific Optimization"
+      ],
+      "modalId": "modal-preview",
+      "discoveredAt": "2026-11-29 01:38 AM PKT"
     }
   ]
 }
