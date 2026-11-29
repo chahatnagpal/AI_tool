@@ -588,6 +588,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-11-29 01:38 AM PKT"
+  },
+  {
+    "id": "alt-text-accessibility-engine",
+    "name": "Alt-Text Accessibility Engine",
+    "category": "SEO",
+    "iconClass": "icon-seo",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.5\"/><path d=\"M21 15l-5-5L5 21\"/></svg>",
+    "desc": "Analyzes images to generate context-aware, SEO-optimized alt text that adheres to WCAG accessibility standards. Boosts search engine rankings while ensuring your visual content is fully accessible to screen readers.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "WCAG-compliant descriptions",
+      "Keyword-integrated alt tags",
+      "Bulk image processing"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-11-29 05:44 PM PKT"
   }
 ];
 
