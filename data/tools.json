@@ -1,9 +1,9 @@
 {
   "version": "2.4.0",
-  "lastUpdated": "2026-11-29T17:44:30.096285+05:00",
+  "lastUpdated": "2026-11-30T02:00:27.016268+05:00",
   "timezone": "Asia/Karachi (PKT)",
   "schedule": "09:00 PKT & 18:00 PKT Daily",
-  "totalTools": 34,
+  "totalTools": 36,
   "tools": [
     {
       "id": "summarizer",
@@ -604,6 +604,42 @@
       ],
       "modalId": "modal-preview",
       "discoveredAt": "2026-11-29 05:44 PM PKT"
+    },
+    {
+      "id": "log-pattern-analyzer",
+      "name": "Log Pattern Analyzer",
+      "category": "Developer",
+      "iconClass": "icon-dev",
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 19.5A2.5 2.5 0 0 1 6.5 17H20\"/><path d=\"M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z\"/></svg>",
+      "desc": "Automatically parses massive log files to identify anomalies, recurring error patterns, and performance bottlenecks using heuristic clustering.",
+      "status": "coming-soon",
+      "statusLabel": "New Discovery",
+      "popular": false,
+      "features": [
+        "Anomaly detection",
+        "Log pattern clustering",
+        "Root cause suggestion"
+      ],
+      "modalId": "modal-preview",
+      "discoveredAt": "2026-11-30 02:00 AM PKT"
+    },
+    {
+      "id": "pdf-data-extractor",
+      "name": "PDF Data Extractor",
+      "category": "PDF",
+      "iconClass": "icon-pdf",
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"/><polyline points=\"14 2 14 8 20 8\"/><line x1=\"16\" y1=\"13\" x2=\"8\" y2=\"13\"/><line x1=\"16\" y1=\"17\" x2=\"8\" y2=\"17\"/><polyline points=\"10 9 9 9 8 9\"/></svg>",
+      "desc": "Intelligently extracts unstructured data from complex PDF tables and forms, converting them into clean, structured JSON or CSV formats.",
+      "status": "coming-soon",
+      "statusLabel": "New Discovery",
+      "popular": false,
+      "features": [
+        "Table structure detection",
+        "OCR integration",
+        "Format normalization"
+      ],
+      "modalId": "modal-preview",
+      "discoveredAt": "2026-11-30 02:00 AM PKT"
     }
   ]
 }
