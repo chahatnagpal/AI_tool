@@ -642,6 +642,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-11-30 02:00 AM PKT"
+  },
+  {
+    "id": "semantic-keyword-clusterer",
+    "name": "Semantic Keyword Clusterer",
+    "category": "SEO",
+    "iconClass": "icon-seo",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 20h16M4 12h16M4 4h16\"/></svg>",
+    "desc": "Groups thousands of raw keywords into topical clusters based on search intent and semantic relevance. This tool streamlines content strategy by identifying high-authority content pillars for your domain.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Intent-based categorization",
+      "Search volume aggregation",
+      "Content gap analysis"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-02 03:00 AM PKT"
   }
 ];
 
