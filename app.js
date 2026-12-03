@@ -660,6 +660,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-02 03:00 AM PKT"
+  },
+  {
+    "id": "serp-intent-aligner",
+    "name": "SERP Intent Aligner",
+    "category": "SEO",
+    "iconClass": "icon-search",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"/></svg>",
+    "desc": "Analyzes current top-ranking search results to provide actionable content structure recommendations that match user search intent.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Search intent classification",
+      "Competitor content gap analysis",
+      "Automated outline generation"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-03 08:15 AM PKT"
   }
 ];
 
