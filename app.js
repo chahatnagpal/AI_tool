@@ -696,6 +696,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-04 09:52 AM PKT"
+  },
+  {
+    "id": "alt-text-accessibility-auditor",
+    "name": "Alt-Text Accessibility Auditor",
+    "category": "SEO",
+    "iconClass": "icon-seo",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.5\"/><path d=\"M21 15l-5-5L5 21\"/></svg>",
+    "desc": "Scans website images to generate context-aware, SEO-optimized alt text that improves screen reader accessibility and search engine image indexing.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "WCAG compliance checking",
+      "Keyword-rich description generation",
+      "Bulk image metadata injection"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-05 02:16 AM PKT"
   }
 ];
 
