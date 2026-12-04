@@ -678,6 +678,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-03 08:15 AM PKT"
+  },
+  {
+    "id": "regex-pattern-weaver",
+    "name": "Regex Pattern Weaver",
+    "category": "Developer",
+    "iconClass": "icon-dev",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 7V4h16v3M9 20h6M12 4v16\"/></svg>",
+    "desc": "Translates plain-language requirements into complex, production-ready Regular Expressions with instant validation and test-case generation.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Natural language to Regex conversion",
+      "Real-time pattern testing",
+      "Language-specific syntax export"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-04 09:52 AM PKT"
   }
 ];
 
