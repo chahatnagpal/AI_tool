@@ -750,6 +750,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-06 01:59 AM PKT"
+  },
+  {
+    "id": "brand-voice-synthesizer",
+    "name": "Brand Voice Synthesizer",
+    "category": "Writing",
+    "iconClass": "icon-edit",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 2v20M2 12h20\"/></svg>",
+    "desc": "Analyzes your existing high-performing content to create a reusable style guide and tone-of-voice profile for AI-assisted writing.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Sentiment consistency scoring",
+      "Vocabulary constraint mapping",
+      "Cross-platform style synchronization"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-06 05:43 PM PKT"
   }
 ];
 
