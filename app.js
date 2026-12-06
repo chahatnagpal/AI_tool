@@ -768,6 +768,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-06 05:43 PM PKT"
+  },
+  {
+    "id": "code-refactor-analyzer",
+    "name": "Code Refactor Analyzer",
+    "category": "Developer",
+    "iconClass": "icon-dev",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M16 18l6-6-6-6\"/><path d=\"M8 6l-6 6 6 6\"/></svg>",
+    "desc": "Analyzes existing codebases to suggest modern syntax improvements, performance optimizations, and technical debt reduction strategies.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Syntax modernization",
+      "Complexity scoring",
+      "Automated refactoring suggestions"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-07 01:59 AM PKT"
   }
 ];
 
