@@ -804,6 +804,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-07 07:22 PM PKT"
+  },
+  {
+    "id": "markdown-docs-enhancer",
+    "name": "AI Technical Documentation Architect",
+    "category": "Writing",
+    "iconClass": "icon-writing",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 19.5A2.5 2.5 0 0 1 6.5 17H20\"/><path d=\"M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z\"/></svg>",
+    "desc": "Turn messy engineering notes into crisp developer documentation with API schemas, Mermaid diagrams, and quickstart guides.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Mermaid Flowcharts",
+      "API Reference Cards",
+      "Interactive Guides"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-08 07:58 PM PKT"
   }
 ];
 
