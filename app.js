@@ -822,6 +822,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-08 07:58 PM PKT"
+  },
+  {
+    "id": "video-chapter-generator",
+    "name": "Video Chapter Generator",
+    "category": "Video",
+    "iconClass": "icon-video",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"2\" y=\"2\" width=\"20\" height=\"20\" rx=\"2.18\" ry=\"2.18\"/><line x1=\"7\" y1=\"2\" x2=\"7\" y2=\"22\"/></svg>",
+    "desc": "Analyzes video content to automatically generate accurate, time-stamped chapter markers for YouTube and other platforms. Improves viewer retention and SEO by providing structured navigation for long-form video content.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "AI-driven topic segmentation",
+      "One-click YouTube description export",
+      "Customizable naming conventions"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-12 01:15 AM PKT"
   }
 ];
 
