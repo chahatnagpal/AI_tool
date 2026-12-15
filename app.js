@@ -858,6 +858,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-13 12:02 AM PKT"
+  },
+  {
+    "id": "dependency-graph-visualizer",
+    "name": "Dependency Graph Visualizer",
+    "category": "Developer",
+    "iconClass": "icon-dev",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M18 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3H6a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3h12\"/></svg>",
+    "desc": "Automatically maps complex project dependencies into an interactive visual graph to identify bottlenecks, circular references, and bloated packages.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Interactive dependency tree",
+      "Circular dependency detection",
+      "Bundle size impact analysis"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-16 04:54 AM PKT"
   }
 ];
 
