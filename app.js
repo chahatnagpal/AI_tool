@@ -876,6 +876,42 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-16 04:54 AM PKT"
+  },
+  {
+    "id": "dependency-vulnerability-remediator",
+    "name": "Dependency Vulnerability Remediator",
+    "category": "Developer",
+    "iconClass": "icon-shield",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"/></svg>",
+    "desc": "Automatically scans project dependency trees for security vulnerabilities and generates precise, tested pull requests to update packages to the safest compatible versions.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Automated patch generation",
+      "Compatibility regression testing",
+      "Security risk scoring"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-16 07:57 PM PKT"
+  },
+  {
+    "id": "brand-voice-consistency-checker",
+    "name": "Brand Voice Consistency Checker",
+    "category": "Writing",
+    "iconClass": "icon-pen",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z\"/></svg>",
+    "desc": "Analyzes your long-form content against a defined style guide to ensure tone, vocabulary, and formatting remain consistent across all marketing and technical documentation.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Custom style guide ingestion",
+      "Tone deviation heatmapping",
+      "Real-time rewrite suggestions"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-16 07:57 PM PKT"
   }
 ];
 
