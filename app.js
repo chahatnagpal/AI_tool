@@ -912,6 +912,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-16 07:57 PM PKT"
+  },
+  {
+    "id": "docker-compose-orchestrator",
+    "name": "Docker Compose Orchestrator",
+    "category": "Developer",
+    "iconClass": "icon-dev",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 19.5A2.5 2.5 0 0 1 6.5 17H20\"/><path d=\"M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z\"/></svg>",
+    "desc": "Automatically generates and validates optimized Docker Compose configurations based on your project's tech stack and environment requirements.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Auto-detect stack dependencies",
+      "Environment variable injection",
+      "Security best-practice linting"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-17 11:07 PM PKT"
   }
 ];
 
