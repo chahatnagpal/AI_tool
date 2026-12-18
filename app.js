@@ -966,6 +966,42 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-18 03:08 PM PKT"
+  },
+  {
+    "id": "code-refactor-suggester",
+    "name": "Code Refactor Suggester",
+    "category": "Developer",
+    "iconClass": "icon-dev",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M16 18l6-6-6-6M8 6l-6 6 6 6\"/></svg>",
+    "desc": "Analyzes existing codebases to suggest modern syntax improvements and performance optimizations while maintaining existing logic integrity.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Automated syntax modernization",
+      "Complexity reduction analysis",
+      "Unit test preservation check"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-18 10:55 PM PKT"
+  },
+  {
+    "id": "multimodal-brand-asset-generator",
+    "name": "Multimodal Brand Asset Generator",
+    "category": "Image",
+    "iconClass": "icon-image",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" ry=\"2\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.5\"/><path d=\"M21 15l-5-5L5 21\"/></svg>",
+    "desc": "Generates consistent brand-aligned visual assets, icons, and social media graphics from text prompts based on your brand's specific style guide.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Style guide adherence",
+      "Vector-ready output generation",
+      "Batch asset creation"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-18 10:55 PM PKT"
   }
 ];
 
