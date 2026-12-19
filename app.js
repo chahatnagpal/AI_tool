@@ -1038,6 +1038,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-19 02:42 PM PKT"
+  },
+  {
+    "id": "environment-variable-sync-manager",
+    "name": "EnvSync Manager",
+    "category": "Developer",
+    "iconClass": "icon-dev",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 2v20M2 12h20\"/></svg>",
+    "desc": "Automatically synchronizes, validates, and masks environment variables across distributed development environments to prevent configuration drift and credential leaks.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Cross-environment parity check",
+      "Secret masking and validation",
+      "Automated .env template generation"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-19 10:24 PM PKT"
   }
 ];
 
