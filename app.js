@@ -1074,6 +1074,42 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-20 02:47 PM PKT"
+  },
+  {
+    "id": "legacy-code-refactor-pilot",
+    "name": "Legacy Code Refactor Pilot",
+    "category": "Developer",
+    "iconClass": "icon-dev",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5\"/></svg>",
+    "desc": "Analyzes aging codebases to identify technical debt and automatically suggests modern syntax migrations and performance optimizations.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Syntax Modernization",
+      "Performance Profiling",
+      "Dependency Decoupling"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-20 10:32 PM PKT"
+  },
+  {
+    "id": "seo-content-gap-mapper",
+    "name": "SEO Content Gap Mapper",
+    "category": "SEO",
+    "iconClass": "icon-seo",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"/></svg>",
+    "desc": "Identifies missing semantic topics in your existing articles by comparing them against top-ranking competitor content clusters.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Competitor Benchmarking",
+      "Keyword Gap Analysis",
+      "Content Expansion Suggestions"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-20 10:32 PM PKT"
   }
 ];
 
