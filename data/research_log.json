@@ -1,5 +1,33 @@
 [
   {
+    "execution_utc": "2026-12-20T17:32:39.269450+00:00",
+    "execution_pkt": "2026-12-20 10:32:39 PM PKT",
+    "status": "PUBLISHED",
+    "tools_discovered": 2,
+    "tools_verified": 2,
+    "newly_published": [
+      "Legacy Code Refactor Pilot",
+      "SEO Content Gap Mapper"
+    ],
+    "total_catalog_size": 62,
+    "verification_details": [
+      {
+        "id": "legacy-code-refactor-pilot",
+        "name": "Legacy Code Refactor Pilot",
+        "verified": true,
+        "reason": "Passed all verification criteria",
+        "timestamp": "2026-12-20T22:32:39.269450+05:00"
+      },
+      {
+        "id": "seo-content-gap-mapper",
+        "name": "SEO Content Gap Mapper",
+        "verified": true,
+        "reason": "Passed all verification criteria",
+        "timestamp": "2026-12-20T22:32:39.269450+05:00"
+      }
+    ]
+  },
+  {
     "execution_utc": "2026-12-20T09:47:32.226231+00:00",
     "execution_pkt": "2026-12-20 02:47:32 PM PKT",
     "status": "PUBLISHED",
@@ -1144,26 +1172,6 @@
         "verified": true,
         "reason": "Passed all verification criteria",
         "timestamp": "2026-11-17T17:35:06.404498+05:00"
-      }
-    ]
-  },
-  {
-    "execution_utc": "2026-11-16T22:36:38.594083+00:00",
-    "execution_pkt": "2026-11-17 03:36:38 AM PKT",
-    "status": "PUBLISHED",
-    "tools_discovered": 1,
-    "tools_verified": 1,
-    "newly_published": [
-      "AI Regex & Pattern Architect"
-    ],
-    "total_catalog_size": 13,
-    "verification_details": [
-      {
-        "id": "regex-architect",
-        "name": "AI Regex & Pattern Architect",
-        "verified": true,
-        "reason": "Passed all verification criteria",
-        "timestamp": "2026-11-17T03:36:38.594083+05:00"
       }
     ]
   }
