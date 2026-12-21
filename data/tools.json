@@ -1,9 +1,9 @@
 {
   "version": "2.4.0",
-  "lastUpdated": "2026-12-20T22:32:39.269450+05:00",
+  "lastUpdated": "2026-12-21T16:18:03.379618+05:00",
   "timezone": "Asia/Karachi (PKT)",
   "schedule": "09:00 PKT & 18:00 PKT Daily",
-  "totalTools": 62,
+  "totalTools": 63,
   "tools": [
     {
       "id": "summarizer",
@@ -1108,6 +1108,24 @@
       ],
       "modalId": "modal-preview",
       "discoveredAt": "2026-12-20 10:32 PM PKT"
+    },
+    {
+      "id": "api-contract-mock-generator",
+      "name": "API Contract Mock Generator",
+      "category": "Developer",
+      "iconClass": "icon-dev",
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M16 18l6-6-6-6M8 6l-6 6 6 6\"/></svg>",
+      "desc": "Instantly generates robust mock servers and client SDKs from OpenAPI or Swagger specifications to accelerate frontend development. Eliminates backend dependency by providing realistic, schema-validated API responses.",
+      "status": "coming-soon",
+      "statusLabel": "New Discovery",
+      "popular": false,
+      "features": [
+        "Schema-based mocking",
+        "Dynamic response generation",
+        "TypeScript SDK export"
+      ],
+      "modalId": "modal-preview",
+      "discoveredAt": "2026-12-21 04:18 PM PKT"
     }
   ]
 }
