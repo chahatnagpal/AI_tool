@@ -1128,6 +1128,42 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-21 04:18 PM PKT"
+  },
+  {
+    "id": "environment-secret-sanitizer",
+    "name": "Env Secret Sanitizer",
+    "category": "Developer",
+    "iconClass": "icon-shield",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"/></svg>",
+    "desc": "Automatically scans codebases and configuration files to detect and redact hardcoded API keys, secrets, and credentials before they are committed to version control.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Real-time secret scanning",
+      "Automated .env template generation",
+      "CI/CD pipeline integration"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-22 02:20 AM PKT"
+  },
+  {
+    "id": "image-style-transfer-batcher",
+    "name": "Image Style Batcher",
+    "category": "Image",
+    "iconClass": "icon-image",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" ry=\"2\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.5\"/><path d=\"M21 15l-5-5L5 21\"/></svg>",
+    "desc": "Applies consistent artistic styles or brand-specific color grading to large batches of images using AI-driven style transfer, ensuring visual uniformity across marketing assets.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Bulk style application",
+      "Custom style reference uploading",
+      "Resolution-preserving processing"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-22 02:20 AM PKT"
   }
 ];
 
