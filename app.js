@@ -1164,6 +1164,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-22 02:20 AM PKT"
+  },
+  {
+    "id": "pdf-semantic-query-engine",
+    "name": "PDF Semantic Query Engine",
+    "category": "PDF",
+    "iconClass": "icon-pdf",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"/><polyline points=\"14 2 14 8 20 8\"/></svg>",
+    "desc": "Transforms static PDF documents into interactive knowledge bases, allowing users to perform complex semantic searches and extract structured data via natural language.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Vectorized Search",
+      "Table Data Extraction",
+      "Cross-Document Synthesis"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-22 03:53 PM PKT"
   }
 ];
 
