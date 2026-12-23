@@ -1,5 +1,33 @@
 [
   {
+    "execution_utc": "2026-12-23T11:00:29.524016+00:00",
+    "execution_pkt": "2026-12-23 04:00:29 PM PKT",
+    "status": "PUBLISHED",
+    "tools_discovered": 2,
+    "tools_verified": 2,
+    "newly_published": [
+      "Legacy Code Doc Generator",
+      "Video Accessibility Auditor"
+    ],
+    "total_catalog_size": 70,
+    "verification_details": [
+      {
+        "id": "legacy-code-documentation-generator",
+        "name": "Legacy Code Doc Generator",
+        "verified": true,
+        "reason": "Passed all verification criteria",
+        "timestamp": "2026-12-23T16:00:29.524016+05:00"
+      },
+      {
+        "id": "ai-video-accessibility-auditor",
+        "name": "Video Accessibility Auditor",
+        "verified": true,
+        "reason": "Passed all verification criteria",
+        "timestamp": "2026-12-23T16:00:29.524016+05:00"
+      }
+    ]
+  },
+  {
     "execution_utc": "2026-12-22T19:42:34.600385+00:00",
     "execution_pkt": "2026-12-23 12:42:34 AM PKT",
     "status": "PUBLISHED",
@@ -1188,16 +1216,6 @@
   {
     "execution_utc": "2026-11-19T21:03:48.387334+00:00",
     "execution_pkt": "2026-11-20 02:03:48 AM PKT",
-    "status": "NO_CHANGE",
-    "tools_discovered": 0,
-    "tools_verified": 0,
-    "newly_published": [],
-    "total_catalog_size": 17,
-    "verification_details": []
-  },
-  {
-    "execution_utc": "2026-11-19T12:17:22.267185+00:00",
-    "execution_pkt": "2026-11-19 05:17:22 PM PKT",
     "status": "NO_CHANGE",
     "tools_discovered": 0,
     "tools_verified": 0,
