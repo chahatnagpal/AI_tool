@@ -1,9 +1,9 @@
 {
   "version": "2.4.0",
-  "lastUpdated": "2026-12-23T16:00:29.524016+05:00",
+  "lastUpdated": "2026-12-24T00:22:47.081307+05:00",
   "timezone": "Asia/Karachi (PKT)",
   "schedule": "09:00 PKT & 18:00 PKT Daily",
-  "totalTools": 70,
+  "totalTools": 71,
   "tools": [
     {
       "id": "summarizer",
@@ -1252,6 +1252,24 @@
       ],
       "modalId": "modal-preview",
       "discoveredAt": "2026-12-23 04:00 PM PKT"
+    },
+    {
+      "id": "legacy-code-to-typescript-migrator",
+      "name": "Legacy-to-TS Migrator",
+      "category": "Developer",
+      "iconClass": "icon-dev",
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5\"/></svg>",
+      "desc": "Automatically analyzes legacy JavaScript files to generate type-safe TypeScript interfaces and refactor code for modern standards. It drastically reduces manual migration time while ensuring type integrity.",
+      "status": "coming-soon",
+      "statusLabel": "New Discovery",
+      "popular": false,
+      "features": [
+        "Automated type inference",
+        "JSDoc to TS conversion",
+        "Dependency graph mapping"
+      ],
+      "modalId": "modal-preview",
+      "discoveredAt": "2026-12-24 12:22 AM PKT"
     }
   ]
 }
