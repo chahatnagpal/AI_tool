@@ -1272,6 +1272,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-24 12:22 AM PKT"
+  },
+  {
+    "id": "log-pattern-anomaly-detector",
+    "name": "Log Pattern Anomaly Detector",
+    "category": "Developer",
+    "iconClass": "icon-dev",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83\"/></svg>",
+    "desc": "Analyzes raw server logs to identify and alert on unusual execution patterns or silent errors that standard monitoring tools often overlook.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Automated pattern clustering",
+      "Real-time anomaly alerting",
+      "Log noise reduction"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-25 12:18 AM PKT"
   }
 ];
 
