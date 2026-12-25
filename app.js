@@ -1308,6 +1308,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-25 04:11 PM PKT"
+  },
+  {
+    "id": "financial-model-builder",
+    "name": "AI SaaS Unit Economics & CAC Planner",
+    "category": "Business",
+    "iconClass": "icon-biz",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><line x1=\"12\" y1=\"1\" x2=\"12\" y2=\"23\"/><path d=\"M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6\"/></svg>",
+    "desc": "Calculate LTV/CAC ratios, payback periods, gross margin burn, and runway forecasts with sensitivity analysis.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "LTV/CAC Modeling",
+      "Payback Period",
+      "Runway Sensitivity"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-26 12:06 AM PKT"
   }
 ];
 
