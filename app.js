@@ -1290,6 +1290,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-25 12:18 AM PKT"
+  },
+  {
+    "id": "ai-pdf-table-formatter",
+    "name": "AI PDF Table Formatter",
+    "category": "PDF",
+    "iconClass": "icon-pdf",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 3h18v18H3zM3 9h18M3 15h18M9 3v18M15 3v18\"/></svg>",
+    "desc": "Extracts complex, unstructured tables from dense PDF documents and converts them into clean, machine-readable CSV or JSON formats. Perfect for financial reports and research papers requiring structured data migration.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Multi-page Table Stitching",
+      "Intelligent Cell Merging",
+      "Export to JSON/CSV"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-25 04:11 PM PKT"
   }
 ];
 
