@@ -1326,6 +1326,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-26 12:06 AM PKT"
+  },
+  {
+    "id": "dynamic-og-image-generator",
+    "name": "Dynamic OG Image Generator",
+    "category": "Image",
+    "iconClass": "icon-image",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.5\"/><path d=\"M21 15l-5-5L5 21\"/></svg>",
+    "desc": "Transforms blog post metadata into high-converting, branded Open Graph social media images using customizable AI-driven design templates.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Automated template branding",
+      "Batch processing for content libraries",
+      "Social platform aspect ratio presets"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-26 03:41 PM PKT"
   }
 ];
 
