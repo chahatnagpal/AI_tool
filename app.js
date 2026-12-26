@@ -1344,6 +1344,42 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-26 03:41 PM PKT"
+  },
+  {
+    "id": "git-commit-message-synthesizer",
+    "name": "Git Commit Synthesizer",
+    "category": "Developer",
+    "iconClass": "icon-git",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M16 18l6-6-6-6M8 6l-6 6 6 6\"/></svg>",
+    "desc": "Automatically generates standardized, conventional commit messages by analyzing staged code changes and diff context to ensure repository consistency.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Conventional Commits support",
+      "Diff-based context analysis",
+      "Auto-linking issue trackers"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-26 10:52 PM PKT"
+  },
+  {
+    "id": "ai-content-readability-refiner",
+    "name": "Readability Refiner",
+    "category": "Writing",
+    "iconClass": "icon-edit",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 2v20M2 12h20\"/></svg>",
+    "desc": "Analyzes written content to optimize sentence structure and vocabulary for specific target audience reading levels, improving engagement and clarity.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Flesch-Kincaid scoring",
+      "Tone adjustment",
+      "Passive voice reduction"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-26 10:52 PM PKT"
   }
 ];
 
