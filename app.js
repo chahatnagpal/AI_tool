@@ -1380,6 +1380,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-26 10:52 PM PKT"
+  },
+  {
+    "id": "semantic-content-repurposer",
+    "name": "Semantic Content Repurposer",
+    "category": "Writing",
+    "iconClass": "icon-write",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 2v20M2 12h20\"/></svg>",
+    "desc": "Transforms long-form articles into optimized social media threads, newsletters, and bulleted summaries while maintaining the original brand voice.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Multi-platform formatting",
+      "Tone consistency engine",
+      "Key insight extraction"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-27 11:16 PM PKT"
   }
 ];
 
