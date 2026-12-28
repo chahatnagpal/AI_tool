@@ -1398,6 +1398,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-27 11:16 PM PKT"
+  },
+  {
+    "id": "image-to-tailwind-component",
+    "name": "Image to Tailwind Component",
+    "category": "Image",
+    "iconClass": "icon-image",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/><circle cx=\"8.5\" cy=\"8.5\" r=\"1.5\"/><path d=\"M21 15l-5-5L5 21\"/></svg>",
+    "desc": "Converts UI design mockups or screenshots into clean, production-ready React components styled with Tailwind CSS.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Visual-to-code conversion",
+      "Tailwind class optimization",
+      "Component structure generation"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-28 05:36 PM PKT"
   }
 ];
 
