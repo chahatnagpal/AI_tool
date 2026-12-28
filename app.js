@@ -1416,6 +1416,42 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-28 05:36 PM PKT"
+  },
+  {
+    "id": "ui-component-theme-sync",
+    "name": "UI Component Theme Sync",
+    "category": "Developer",
+    "iconClass": "icon-dev",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5\"/></svg>",
+    "desc": "Automatically synchronizes design tokens and CSS variables across disparate frontend component libraries to ensure visual consistency. It eliminates manual style updates by mapping design system changes directly to your codebase.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Token mapping automation",
+      "Cross-framework compatibility",
+      "Visual regression alerts"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-29 04:04 AM PKT"
+  },
+  {
+    "id": "video-chapter-metadata-generator",
+    "name": "Video Chapter Metadata Generator",
+    "category": "Video",
+    "iconClass": "icon-video",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"2\" y=\"2\" width=\"20\" height=\"20\" rx=\"2\" ry=\"2\"/><path d=\"M10 15l5-3-5-3z\"/></svg>",
+    "desc": "Analyzes long-form video content to generate accurate, timestamped chapter markers and SEO-optimized descriptions. This tool drastically improves viewer retention and search discoverability on platforms like YouTube and Vimeo.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Semantic scene detection",
+      "Auto-generated SEO titles",
+      "JSON/VTT export support"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-29 04:04 AM PKT"
   }
 ];
 
