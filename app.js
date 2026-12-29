@@ -1488,6 +1488,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-29 04:47 PM PKT"
+  },
+  {
+    "id": "video-chapter-summarizer",
+    "name": "Video Chapter Summarizer",
+    "category": "Video",
+    "iconClass": "icon-video",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polygon points=\"23 7 16 12 23 17 23 7\"/><rect x=\"1\" y=\"5\" width=\"15\" height=\"14\" rx=\"2\" ry=\"2\"/></svg>",
+    "desc": "Analyzes long-form video content to generate accurate, time-stamped chapters and concise summaries for improved viewer engagement and SEO indexing.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Automated timestamp extraction",
+      "Key-point bullet summarization",
+      "YouTube description formatting"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-30 01:31 AM PKT"
   }
 ];
 
