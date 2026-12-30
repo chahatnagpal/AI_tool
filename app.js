@@ -1524,6 +1524,42 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-30 04:23 PM PKT"
+  },
+  {
+    "id": "ai-log-anomaly-detector",
+    "name": "AI Log Anomaly Detector",
+    "category": "Developer",
+    "iconClass": "icon-dev",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 2v20M2 12h20\"/></svg>",
+    "desc": "Automatically parses complex server logs to identify patterns, errors, and security anomalies using machine learning. It reduces debugging time by highlighting critical failures before they impact production.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Real-time log stream analysis",
+      "Automated error categorization",
+      "Predictive failure alerts"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-31 12:57 AM PKT"
+  },
+  {
+    "id": "pdf-to-structured-data-extractor",
+    "name": "PDF to Structured Data Extractor",
+    "category": "PDF",
+    "iconClass": "icon-pdf",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"/><polyline points=\"14 2 14 8 20 8\"/></svg>",
+    "desc": "Uses vision-language models to accurately extract tables, forms, and unstructured text from PDFs into clean JSON or CSV formats. Ideal for digitizing invoices, research papers, and legal documents.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Table-to-JSON conversion",
+      "Multi-page document processing",
+      "Custom schema mapping"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-31 12:57 AM PKT"
   }
 ];
 
