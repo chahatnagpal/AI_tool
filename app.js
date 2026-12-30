@@ -1506,6 +1506,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-30 01:31 AM PKT"
+  },
+  {
+    "id": "automated-unit-test-generator",
+    "name": "UnitTest Architect",
+    "category": "Developer",
+    "iconClass": "icon-dev",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5\"/></svg>",
+    "desc": "Automatically generates comprehensive unit test suites for functions and classes by analyzing source code logic and edge cases. Reduces boilerplate testing time while ensuring high code coverage.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Framework-agnostic generation",
+      "Edge case identification",
+      "Mock data injection"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-30 04:23 PM PKT"
   }
 ];
 
