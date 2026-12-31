@@ -1560,6 +1560,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-31 12:57 AM PKT"
+  },
+  {
+    "id": "sql-schema-visual-mapper",
+    "name": "SQL Schema Visual Mapper",
+    "category": "Developer",
+    "iconClass": "icon-database",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M21 12c0 1.66-4.03 3-9 3s-9-1.34-9-3m18 0v6c0 1.66-4.03 3-9 3s-9-1.34-9-3v-6m18 0c0 1.66-4.03 3-9 3s-9-1.34-9-3\"/></svg>",
+    "desc": "Automatically translates raw SQL dump files into interactive, high-fidelity Entity Relationship Diagrams (ERDs) to accelerate database architecture onboarding.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Auto-detects foreign key relationships",
+      "Export to Mermaid.js or PNG",
+      "Schema optimization suggestions"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2026-12-31 04:42 PM PKT"
   }
 ];
 
