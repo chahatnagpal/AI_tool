@@ -1578,6 +1578,24 @@ const TOOLS_DATA = [
     ],
     "modalId": "modal-preview",
     "discoveredAt": "2026-12-31 04:42 PM PKT"
+  },
+  {
+    "id": "semantic-video-indexer",
+    "name": "Semantic Video Indexer",
+    "category": "Video",
+    "iconClass": "icon-video",
+    "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polygon points=\"23 7 16 12 23 17 23 7\"/><rect x=\"1\" y=\"5\" width=\"15\" height=\"14\" rx=\"2\" ry=\"2\"/></svg>",
+    "desc": "Uses multimodal AI to transcribe, tag, and index video content, allowing users to search for specific visual moments or spoken topics within long-form media.",
+    "status": "coming-soon",
+    "statusLabel": "New Discovery",
+    "popular": false,
+    "features": [
+      "Frame-level semantic search",
+      "Automatic chapter timestamping",
+      "Multi-language keyword extraction"
+    ],
+    "modalId": "modal-preview",
+    "discoveredAt": "2027-01-02 03:56 PM PKT"
   }
 ];
 
